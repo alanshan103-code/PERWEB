@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>屏科大產學合作中心 | 介紹</title>
+    <style>
+        body { font-family: "Microsoft JhengHei", sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 40px auto; padding: 20px; background: #fff; }
+        .header { border-bottom: 3px solid #2d5a27; padding-bottom: 10px; margin-bottom: 30px; }
+        h2 { color: #2d5a27; }
+        .feature-box { background: #f9f9f9; border-left: 5px solid #f39c12; padding: 20px; margin: 20px 0; }
+        .back-btn { display: inline-block; margin-top: 20px; color: #2d5a27; text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>國立屏東科技大學</h1>
+        <h2>產學合作中心 (Center for Industry-Academia Cooperation)</h2>
+    </div>
+
+    <p>屏科大產學合作中心是連結「校園研究」與「產業需求」的核心橋樑。我們利用屏科大豐富的農業、工程及管理資源，協助企業進行技術轉移與產品開發。</p>
+
+    <div class="feature-box">
+        <h3>主要任務：</h3>
+        <ul>
+            <li><strong>技術媒合：</strong> 將教授的研發成果對接到相關企業。</li>
+            <li><strong>創業輔導：</strong> 協助學生與教師進行創新創業（育成中心）。</li>
+            <li><strong>專案開發：</strong> 執行政府與民間委託之產學研究計畫。</li>
+            <li><strong>智慧財產權：</strong> 負責全校專利申請與管理。</li>
+        </ul>
+    </div>
+
+    <p>作為屏科大的一份子，我們鼓勵學生透過產學合作專案，提早接觸業界實務，累積職場競爭力。</p>
+
+    <a href="index.html" class="back-btn">← 返回單彥綸的個人名片</a>
+
+</body>
+</html>
