@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>單彥綸 | 個人簡介</title>
+    <style>
+        :root {
+            --primary-color: #2d5a27; /* 屏科大森林綠質感 */
+            --accent-color: #8db600;
+            --text-color: #333;
+            --bg-color: #f4f7f6;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", "Microsoft JhengHei", sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: var(--text-color);
+        }
+
+        .card {
+            background: white;
+            width: 90%;
+            max-width: 450px;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .profile-img {
+            width: 100px;
+            height: 100px;
+            background: var(--primary-color);
+            color: white;
+            font-size: 40px;
+            line-height: 100px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            font-weight: bold;
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+            color: var(--primary-color);
+        }
+
+        p.school {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .divider {
+            height: 2px;
+            width: 50px;
+            background: var(--accent-color);
+            margin: 0 auto 25px;
+        }
+
+        .info-section {
+            text-align: left;
+            margin-bottom: 30px;
+        }
+
+        .info-item {
+            margin-bottom: 15px;
+            padding-left: 10px;
+            border-left: 3px solid var(--accent-color);
+        }
+
+        .info-label {
+            font-size: 0.85rem;
+            font-weight: bold;
+            color: #888;
+            text-transform: uppercase;
+        }
+
+        .info-value {
+            font-size: 1.05rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary-color);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+
+        .btn:hover {
+            background: var(--accent-color);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="profile-img">單</div>
+        <h1>單彥綸</h1>
+        <p class="school">國立屏東科技大學</p>
+        
+        <div class="divider"></div>
+
+        <div class="info-section">
+            <div class="info-item">
+                <div class="info-label">教育背景</div>
+                <div class="info-value">NPUST 學生</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">核心特質</div>
+                <div class="info-value">邏輯思考、解決問題、團隊協作</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">目標</div>
+                <div class="info-value">精進專業技術，連結產學實務</div>
+            </div>
+        </div>
+
+        <a href="mailto:your-email@example.com" class="btn">聯繫我</a>
+    </div>
+
+</body>
+</html>
